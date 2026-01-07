@@ -25,7 +25,6 @@ export function CheckoutPage({ cart }) {
   return (
     <>
       <title>Checkout</title>
-      <link rel="icon" type="image/svg+xml" href="cart-favicon.png" />
 
       <CheckoutHeader />
 
@@ -150,7 +149,7 @@ export function CheckoutPage({ cart }) {
                   Place your order
                 </button>
               </>
-            )};
+            )}
           </div>
         </div>
       </div>
