@@ -7,6 +7,9 @@ export function OrderDetailsGrid({ order }) {
   return (
     <div className="order-details-grid">
       {order.products.map((orderProduct) => {
+        const orderId = order.id;
+        const productId = orderProduct.product.id;
+
         return (
           <Fragment key={orderProduct.product.id} >
             <div className="product-image-container">
@@ -30,7 +33,7 @@ export function OrderDetailsGrid({ order }) {
             </div>
 
             <div className="product-actions">
-              <Link to="/tracking">
+              <Link to={`/tracking/${orderId}/${productId}`}>
                 <button className="track-package-button button-secondary">
                   Track package
                 </button>
