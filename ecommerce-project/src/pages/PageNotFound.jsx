@@ -1,10 +1,10 @@
 import { Header } from '../components/Header';
 import './PageNotFound.css';
 
-export function PageNotFound() {
+export function PageNotFound({ cart }) {
   return (
     <>
-      <Header />
+      <Header cart={cart} />
 
       <main className="page-not-found">
         <section className="page-not-found-content">
