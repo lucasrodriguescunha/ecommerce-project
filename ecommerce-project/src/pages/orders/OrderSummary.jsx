@@ -1,6 +1,6 @@
-import { DeliveryOptions } from './DeliveryOptions';
+import { DeliveryOptions } from '../../pages/checkout/DeliveryOptions';
 import { CartItemDetails } from '../../components/CartItemDetails';
-import { DeliveryDate } from '../../components/DeliveryDate';
+import { DeliveryDate } from '../checkout/DeliveryDate';
 
 export function OrderSummary({ cart, deliveryOptions }) {
   return (
