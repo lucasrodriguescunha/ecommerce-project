@@ -2,7 +2,7 @@ import { DeliveryOptions } from '../../pages/checkout/DeliveryOptions';
 import { CartItemDetails } from '../../components/CartItemDetails';
 import { DeliveryDate } from '../checkout/DeliveryDate';
 
-export function OrderSummary({ cart, deliveryOptions }) {
+export function OrderSummary({ cart, deliveryOptions, loadCart }) {
   return (
     <div className="order-summary">
       {cart.map((cartItem) => (
@@ -18,6 +18,7 @@ export function OrderSummary({ cart, deliveryOptions }) {
             <DeliveryOptions
               cartItem={cartItem}
               deliveryOptions={deliveryOptions}
+              loadCart={loadCart}
             />
           </div>
         </div>
