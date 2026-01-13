@@ -46,6 +46,14 @@ export function CartItemDetails({ cartItem, loadCart }) {
                 className="quantity-input"
                 value={quantity}
                 onChange={(event) => setQuantity(event.target.value)}
+                onKeyDown={(event) => {
+                  if (event.key === 'Enter') {
+                    updateCartItem();
+                  } else if (event.key === 'Escape') {
+                    setQuantity(cartItem.quantity);
+                    setIsUpdating(false);
+                  }
+                }}
               />
             ) : (
               <span className="quantity-label">
