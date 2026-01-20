@@ -15,7 +15,7 @@ function ChatMessages({ chatMessages }) {
   if (chatMessages.length === 0) {
     return (
       <div className="chat-messages-container" style={{ textAlign: 'center' }}>
-        <p>Welcome to the chatbot project! Send a message using the textbox below.</p>
+        <p>Bem-vindo(a) ao projeto de chatbot! Envie uma mensagem usando a caixa de texto abaixo.</p>
       </div>
     );
   }

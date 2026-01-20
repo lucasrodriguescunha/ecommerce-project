@@ -73,7 +73,7 @@ export function ChatInput({ chatMessages, setChatMessages }) {
   return (
     <div className="chat-input-container">
       <input
-        placeholder="Send a message to Chatbot"
+        placeholder="Enviar uma mensagem para o chatbot"
         size="30"
         onChange={saveInputText}
         onKeyDown={handleKeyDown}
@@ -88,13 +88,13 @@ export function ChatInput({ chatMessages, setChatMessages }) {
         // Desativa o botão se estiver carregando ou se o texto estiver vazio
         disabled={isLoading || inputText.trim() === ''}
       >
-        Send
+        Enviar
       </button>
       <button
         onClick={handleClearChatMessage}
         className="clear-button"
       >
-        Clear
+        Limpar
       </button>
     </div>
   );
